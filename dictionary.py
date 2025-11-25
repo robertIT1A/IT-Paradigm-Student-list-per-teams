@@ -5,6 +5,7 @@ student = {
     "Creatives":[],
 }
 
+
 while True:
     student_name = input("Enter Student Name: ")
     teams = input("Enter Student teams")
@@ -12,4 +13,5 @@ while True:
     if teams == "Website Developer":
         student["Website Developer"] = student_name
         print(student)
+
     
