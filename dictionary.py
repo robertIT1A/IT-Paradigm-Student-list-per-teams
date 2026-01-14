@@ -4,7 +4,7 @@ student = {
     "Documentation":[],
     "Creatives":[],
 }
-
+#gawin ko to bukas
 
 while True:
     student_name = input("Enter Student Name: ")
@@ -15,3 +15,4 @@ while True:
         print(student)
 
     
+
